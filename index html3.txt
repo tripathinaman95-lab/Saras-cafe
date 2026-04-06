@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saras Cafe</title>
+<style>
+body {font-family: Arial; margin:0; background:#f5f5f5; scroll-behavior:smooth;}
+header {background:#1f3d2b; color:white; padding:25px; text-align:center;}
+nav {display:flex; justify-content:center; gap:15px; background:#14532d; padding:10px; flex-wrap:wrap;}
+nav a {color:white; text-decoration:none; font-weight:bold;}
+section {padding:20px; max-width:900px; margin:auto;}
+.card {background:white; padding:20px; border-radius:12px; margin:15px 0; box-shadow:0 3px 10px rgba(0,0,0,0.1);} 
+button {background:#16a34a; color:white; padding:12px 18px; border:none; border-radius:6px; cursor:pointer; margin:5px;}
+.menu-item {display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid #eee;}
+.footer {background:#1f3d2b; color:white; text-align:center; padding:20px; margin-top:20px;}
+</style>
+</head>
+<body><header>
+<h1>Saras Cafe</h1>
+<p>Fresh • Hygienic • Rooftop Dining in Varanasi</p>
+<button onclick="orderNow()">Order on WhatsApp</button>
+</header><nav>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#features">Highlights</a>
+<a href="#contact">Contact</a>
+<a href="#reviews">Reviews</a>
+</nav><section id="about">
+<h2>About Us</h2>
+<div class="card">
+<p>Located near Kaal Bhairav Temple, Saras Cafe offers hygienic, freshly prepared food in a calm and comfortable setting. Perfect for guests visiting Kashi Vishwanath and nearby temples. Enjoy homestyle flavours, quick service, and a friendly environment with rooftop seating.</p>
+</div>
+</section><section id="menu">
+<h2>Menu</h2>
+<div class="card">
+<h3>Rice</h3>
+<div class="menu-item"><span>Veg Biryani</span><span>₹250</span></div>
+<div class="menu-item"><span>Veg Pulao</span><span>₹190</span></div>
+<div class="menu-item"><span>Paneer Biryani</span><span>₹280</span></div><h3>Snacks</h3>
+<div class="menu-item"><span>Chilli Paneer</span><span>₹300</span></div>
+<div class="menu-item"><span>French Fries</span><span>₹190</span></div>
+<div class="menu-item"><span>Honey Chilli Potato</span><span>₹250</span></div><h3>Chinese</h3>
+<div class="menu-item"><span>Fried Rice</span><span>₹220</span></div>
+<div class="menu-item"><span>Hakka Noodles</span><span>₹200</span></div>
+<div class="menu-item"><span>Veg Chowmein</span><span>₹220</span></div><h3>Beverages</h3>
+<div class="menu-item"><span>Cold Coffee</span><span>₹150</span></div>
+<div class="menu-item"><span>Lassi</span><span>₹120</span></div>
+<div class="menu-item"><span>Mojito</span><span>₹140</span></div>
+</div>
+</section><section id="features">
+<h2>Highlights</h2>
+<div class="card">
+<p><b>Dining:</b> Breakfast, Lunch, Dinner, Table Service</p>
+<p><b>Special:</b> Rooftop Seating, Family Friendly, Quiet Atmosphere</p>
+<p><b>Amenities:</b> Free Wi-Fi, Clean Restrooms</p>
+<p><b>Accessibility:</b> Wheelchair Parking</p>
+<p><b>Payments:</b> Credit Cards Accepted</p>
+</div>
+</section><section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p><b>Phone:</b> 1800 412 7268</p>
+<p><b>Address:</b> K 53/48-4 Madhyameshwar, Varanasi</p>
+<button onclick="orderNow()">Order on WhatsApp</button>
+<button onclick="payNow()">Pay via UPI</button>
+</div>
+</section><section id="reviews">
+<h2>Customer Reviews</h2>
+<div class="card">
+<p>⭐️⭐️⭐️⭐️⭐️ "Amazing food and peaceful environment!"</p>
+<p>⭐️⭐️⭐️⭐️ "Quick service and great taste."</p>
+<p>⭐️⭐️⭐️⭐️⭐️ "Best place after temple visit!"</p>
+</div>
+</section><div class="footer">
+<p>© 2026 Saras Cafe | Varanasi</p>
+</div><script>
+function orderNow() {
+window.open("https://wa.me/919999999999?text=I%20want%20to%20order%20food%20from%20Saras%20Cafe");
+}
+
+function payNow() {
+alert("Add your UPI link here");
+}
+</script></body>
+</html>
